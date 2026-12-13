@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+
+	 <style>
+        body {
+            margin: 0;
+            padding: 24px 20px 56px;
+            background-color: midnightblue;
+            background-image: linear-gradient(black, midnightblue);
+            color: ivory;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .drink-page {
+            max-width: 980px;
+            margin: 0 auto;
+        }
+
+        .back-link {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: lavender;
+            color: midnightblue;
+            border-radius: 20px;
+            text-decoration: none;
+        }
+
+        h1 {
+            margin: 22px 0 32px;
+            text-align: center;
+            font: italic 42px Georgia, serif;
+        }
+
+        .drink-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .drink-card {
+            flex: 0 1 280px;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 12px;
+            background-color: ivory;
+            color: midnightblue;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .drink-card img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 2 / 3;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .drink-card figcaption {
+            padding: 14px 6px 6px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="drink-page">
+        <a class="back-link" href="about.html">← Back to About Me</a>
+
+        <h1>My Favourite Drinks</h1>
+
+        <div class="drink-grid">
+            <figure class="drink-card">
+                <img src="images/icechoc.jpg" alt="A photo of iced chocolate">
+                <figcaption>Iced Chocolate</figcaption>
+            </figure>
+
+            <figure class="drink-card">
+                <img src="images/orangejuice.jpg" alt="A photo of fresh orange juice">
+                <figcaption>Fresh Orange Juice</figcaption>
+            </figure>
+
+            <figure class="drink-card">
+                <img src="images/tea.jpg" alt="A photo of iced tea">
+                <figcaption>Iced Tea</figcaption>
+            </figure>
+
+            <figure class="drink-card">
+                <img src="images/mango.jpg" alt="A photo of mango smoothie">
+                <figcaption>Mango Smoothie</figcaption>
+            </figure>
+
+            <figure class="drink-card">
+                <img src="images/milk.jpg" alt="A photo of strawberry milk">
+                <figcaption>Strawberry Milk</figcaption>
+            </figure>
+        </div>
+    </div>
+</body>
+</html>

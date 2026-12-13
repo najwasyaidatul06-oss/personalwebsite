@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+
+	 <style>
+        body {
+            margin: 0;
+            padding: 24px 20px 56px;
+            background-color: midnightblue;
+            background-image: linear-gradient(black, midnightblue);
+            color: ivory;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .dessert-page {
+            max-width: 980px;
+            margin: 0 auto;
+        }
+
+        .back-link {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: lavender;
+            color: midnightblue;
+            border-radius: 20px;
+            text-decoration: none;
+        }
+
+        h1 {
+            margin: 22px 0 32px;
+            text-align: center;
+            font: italic 42px Georgia, serif;
+        }
+
+        .dessert-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .dessert-card {
+            flex: 0 1 280px;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 12px;
+            background-color: ivory;
+            color: midnightblue;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .dessert-card img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .dessert-card figcaption {
+            padding: 14px 6px 6px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="dessert-page">
+        <a class="back-link" href="about.html">← Back to About Me</a>
+
+        <h1>My Favourite Desserts</h1>
+
+        <div class="dessert-grid">
+            <figure class="dessert-card">
+                <img src="images/cake.jpg" alt="A photo of chocolate cake">
+                <figcaption>Chocolate Cake</figcaption>
+            </figure>
+
+            <figure class="dessert-card">
+                <img src="images/dessert.jpg" alt="A photo of chocolate brownies">
+                <figcaption>Chocolate Brownies</figcaption>
+            </figure>
+
+            <figure class="dessert-card">
+                <img src="images/churros.jpg" alt="A photo of churros">
+                <figcaption>Churros</figcaption>
+            </figure>
+
+            <figure class="dessert-card">
+                <img src="images/abc.png" alt="A photo of ais kacang">
+                <figcaption>Ais Kacang</figcaption>
+            </figure>
+
+            <figure class="dessert-card">
+                <img src="images/waffle.jpg" alt="A photo of waffles">
+                <figcaption>Waffles</figcaption>
+            </figure>
+        </div>
+    </div>
+</body>
+</html>
